@@ -1,0 +1,550 @@
+
+<!DOCTYPE html>
+<html lang="en" ng-app="tnetsApp">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="TNETS connects buyers, sellers, traders and businesses through fair trade, import-export facilitation and product sourcing.">
+
+    <meta name="theme-color" content="#075b83">
+
+    <title>TNETS | Connecting Trade. Creating Opportunities.</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body ng-controller="MainController as vm">
+
+<header class="header" ng-class="{'header-scrolled': vm.scrolled}">
+
+    <div class="container nav-container">
+
+        <a href="#home" class="brand">
+            <img src="assets/tnets-logo.png" alt="TNETS Logo">
+
+            <div class="brand-text">
+                <strong>TNETS</strong>
+                <small>CONNECTING TRADE</small>
+            </div>
+        </a>
+
+        <button class="menu-toggle"
+                ng-click="vm.menuOpen = !vm.menuOpen"
+                aria-label="Toggle navigation"
+                aria-expanded="{{vm.menuOpen}}">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="navigation" ng-class="{'open': vm.menuOpen}">
+
+            <a ng-repeat="item in vm.nav"
+               ng-href="{{item.href}}"
+               ng-click="vm.menuOpen = false">
+                {{item.label}}
+            </a>
+
+            <a href="#contact"
+               class="nav-button"
+               ng-click="vm.menuOpen = false">
+                Let's Connect ↗
+            </a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+<main>
+
+    <!-- HERO SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-background"></div>
+
+        <div class="container hero-content">
+
+            <div class="hero-text">
+
+                <span class="eyebrow">
+                    CONNECTING PEOPLE. CONNECTING MARKETS.
+                </span>
+
+                <h1>
+                    Fair Trade.<br>
+                    <em>Balanced Growth.</em>
+                </h1>
+
+                <p>
+                    TNETS brings buyers, sellers, traders and
+                    businesses together through meaningful
+                    trade connections and fair business
+                    opportunities.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#services" class="button button-light">
+                        Explore Our Services ↗
+                    </a>
+
+                    <a href="#about" class="hero-link">
+                        Discover TNETS ↓
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Ocean wave illustration -->
+
+            <div class="ocean-art">
+
+                <div class="sun"></div>
+
+                <svg viewBox="0 0 800 420"
+                     preserveAspectRatio="none"
+                     class="ocean-svg"
+                     aria-hidden="true">
+
+                    <path
+                        d="M0 120 C150 40 240 190 400 110 S650 45 800 125 L800 420 L0 420Z"
+                        fill="#a3dfcf"
+                        opacity=".45"/>
+
+                    <path
+                        d="M0 180 C130 95 250 240 410 165 S660 100 800 185 L800 420 L0 420Z"
+                        fill="#4db99d"
+                        opacity=".75"/>
+
+                    <path
+                        d="M0 230 C140 155 260 290 430 220 S680 150 800 235"
+                        fill="none"
+                        stroke="#d1f2e8"
+                        stroke-width="5"/>
+
+                    <path
+                        d="M0 285 C160 210 300 340 470 270 S680 220 800 290"
+                        fill="none"
+                        stroke="#f0d17c"
+                        stroke-width="3"/>
+
+                    <path
+                        d="M0 330 C150 260 300 390 500 320 S700 280 800 335"
+                        fill="none"
+                        stroke="#c0e9dc"
+                        stroke-width="4"/>
+
+                </svg>
+
+                <div class="ocean-caption">
+                    TRADE WITH PURPOSE. GROW TOGETHER.
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="hero-bottom-wave"></div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section class="section about" id="about">
+
+        <div class="container about-grid">
+
+            <div>
+                <span class="section-label">ABOUT TNETS</span>
+
+                <h2>
+                    Connecting opportunities.
+                    <em>Building relationships.</em>
+                </h2>
+            </div>
+
+            <div class="about-content">
+
+                <p class="large-text">
+                    We believe business becomes stronger when
+                    the right people and opportunities come together.
+                </p>
+
+                <p>
+                    TNETS is a trade and business facilitation
+                    company focused on connecting buyers,
+                    sellers, traders and service providers.
+                </p>
+
+                <p>
+                    We help businesses explore product sourcing,
+                    purchasing and selling opportunities, while
+                    encouraging transparent dealings and
+                    balanced business relationships.
+                </p>
+
+                <a href="#contact" class="text-link">
+                    Let's build a connection ↗
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SERVICES SECTION -->
+
+    <section class="section services" id="services">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-label">WHAT WE DO</span>
+
+                    <h2>
+                        Trade support for
+                        <em>business growth.</em>
+                    </h2>
+                </div>
+
+                <p>
+                    We help businesses find products, explore
+                    markets and connect with suitable business
+                    partners.
+                </p>
+
+            </div>
+
+
+            <div class="service-grid">
+
+                <article class="service-card"
+                         ng-repeat="service in vm.services">
+
+                    <div class="service-icon">
+                        {{service.icon}}
+                    </div>
+
+                    <span class="service-number">
+                        {{service.number}}
+                    </span>
+
+                    <h3>{{service.title}}</h3>
+
+                    <p>{{service.description}}</p>
+
+                    <a href="#contact">
+                        Enquire about this ↗
+                    </a>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FAIR TRADE PHILOSOPHY -->
+
+    <section class="section philosophy" id="values">
+
+        <div class="container philosophy-grid">
+
+            <div class="philosophy-content">
+
+                <span class="section-label">
+                    OUR BUSINESS PHILOSOPHY
+                </span>
+
+                <h2>
+                    One person's growth should not become
+                    another person's <em>burden.</em>
+                </h2>
+
+                <p class="large-text">
+                    Business should create opportunities,
+                    not unnecessary financial pressure.
+                </p>
+
+                <p>
+                    We understand how extra charges can travel
+                    from one person to another.
+                </p>
+
+                <p>
+                    When one party adds excessive charges,
+                    the next person may add further charges
+                    on top of them. This cycle can continue
+                    through the entire trading chain until
+                    the final customer carries the burden.
+                </p>
+
+                <p>
+                    We believe there is a better way.
+                </p>
+
+                <p>
+                    At TNETS, we aim to encourage reasonable
+                    charges, transparent dealings and honest
+                    business relationships.
+                </p>
+
+                <p>
+                    We do not believe in making money by putting
+                    unnecessary pressure on communities or
+                    taking advantage of business relationships.
+                </p>
+
+                <div class="philosophy-highlight">
+                    Fair deals. Balanced relationships.
+                    Shared growth.
+                </div>
+
+            </div>
+
+
+            <div class="philosophy-visual">
+
+                <div class="balance-circle">
+
+                    <div class="balance-content">
+                        <span>THE TNETS PRINCIPLE</span>
+                        <strong>FAIRNESS</strong>
+                        <b>≈</b>
+                        <strong>BALANCE</strong>
+                    </div>
+
+                </div>
+
+                <div class="philosophy-wave wave-one"></div>
+                <div class="philosophy-wave wave-two"></div>
+
+                <div class="visual-caption">
+                    A better way to do business.
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="container promise-grid">
+
+            <div class="promise">
+                <span>01</span>
+                <h3>Fair Dealings</h3>
+                <p>
+                    Reasonable charges and transparent
+                    business practices.
+                </p>
+            </div>
+
+            <div class="promise">
+                <span>02</span>
+                <h3>Mutual Respect</h3>
+                <p>
+                    Respecting buyers, sellers, traders
+                    and service providers.
+                </p>
+            </div>
+
+            <div class="promise">
+                <span>03</span>
+                <h3>Shared Growth</h3>
+                <p>
+                    Building relationships that create
+                    value for everyone involved.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- HOW WE WORK -->
+
+    <section class="section approach" id="approach">
+
+        <div class="container">
+
+            <div class="center-heading">
+
+                <span class="section-label">OUR APPROACH</span>
+
+                <h2>
+                    Simple connections.
+                    <em>Meaningful results.</em>
+                </h2>
+
+                <p>
+                    We focus on understanding business needs
+                    and connecting the right opportunities.
+                </p>
+
+            </div>
+
+
+            <div class="steps-grid">
+
+                <div class="step">
+                    <span>01</span>
+                    <h3>Understand</h3>
+                    <p>
+                        We understand your product,
+                        purchasing or selling requirements.
+                    </p>
+                </div>
+
+                <div class="step">
+                    <span>02</span>
+                    <h3>Connect</h3>
+                    <p>
+                        We help identify relevant buyers,
+                        sellers, suppliers or service providers.
+                    </p>
+                </div>
+
+                <div class="step">
+                    <span>03</span>
+                    <h3>Coordinate</h3>
+                    <p>
+                        We support communication and
+                        coordination between the parties.
+                    </p>
+                </div>
+
+                <div class="step">
+                    <span>04</span>
+                    <h3>Grow Together</h3>
+                    <p>
+                        We encourage fair dealings and
+                        lasting business relationships.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+
+    <section class="section contact" id="contact">
+
+        <div class="container contact-grid">
+
+            <div>
+
+                <span class="section-label light-label">
+                    LET'S CONNECT
+                </span>
+
+                <h2>
+                    Your next opportunity
+                    starts with a <em>conversation.</em>
+                </h2>
+
+                <p>
+                    Looking for a product, supplier,
+                    buyer or trading partner?
+                    Tell us what your business needs.
+                </p>
+
+            </div>
+
+
+            <div class="contact-card">
+
+                <span class="contact-small">
+                    TNETS — CONNECTING TRADE
+                </span>
+
+                <h3>Let's explore possibilities.</h3>
+
+                <p>
+                    We would be glad to hear about
+                    your business requirements.
+                </p>
+
+                <!-- Replace with your official email -->
+
+                <a href="mailto:hello@tnets.in?subject=TNETS%20Business%20Enquiry"
+                   class="button button-gold">
+                    Contact TNETS ↗
+                </a>
+
+                <small>
+                    hello@tnets.in
+                    <br>
+                    Replace with your official email before publishing.
+                </small>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="container footer-inner">
+
+        <a href="#home" class="footer-brand">
+
+            <img src="assets/tnets-logo.png" alt="TNETS">
+
+            <div>
+                <strong>TNETS</strong>
+                <small>Connecting Trade</small>
+            </div>
+
+        </a>
+
+        <p>
+            © {{vm.year}} TNETS.
+            All rights reserved.
+        </p>
+
+        <a href="#home" class="back-top">
+            Back to top ↑
+        </a>
+
+    </div>
+
+</footer>
+
+
+<script src="app.js"></script>
+
+</body>
+</html>
